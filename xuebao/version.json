@@ -1,8 +1,8 @@
 {
-  "versionName": "1.6.30",
-  "versionCode": 50,
-  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.30.apk",
-  "apkSize": 1478919,
-  "publishedAt": "2026-11-18",
-  "notes": "底栏的滑动镜片去掉了边框，只留下通透的玻璃和柔和的阴影。"
+  "versionName": "1.6.31",
+  "versionCode": 51,
+  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.31.apk",
+  "apkSize": 1490111,
+  "publishedAt": "2026-12-02",
+  "notes": "底栏的滑动镜片升级为真正的液态玻璃：按压时膨胀放大，镜片内折射出底下的真实内容，图标和文字在镜片里保持清晰并变为主题色。"
 }
