@@ -1,8 +1,8 @@
 {
-  "versionName": "1.6.32",
-  "versionCode": 52,
-  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.32.apk",
-  "apkSize": 1493647,
+  "versionName": "1.6.33",
+  "versionCode": 53,
+  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.33.apk",
+  "apkSize": 1494131,
   "publishedAt": "2026-12-02",
-  "notes": "底栏液态玻璃按演示稿 1:1 重做：镜片按压膨胀与拖拽拉伸的手感和弹簧节奏完全对齐演示稿，拖动改为增量跟手不再跳变，松手后镜片保持按压态滑到目标页签再自然回弹。"
+  "notes": "底栏镜片手感优化：松手后镜片不再延迟回落，滑行到位就立即自然放下；划片内的图标和文字不再随按压、拖拽拉伸放大，保持接近原始大小，只保留轻微的透镜弧度。"
 }
