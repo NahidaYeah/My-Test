@@ -1,8 +1,8 @@
 {
-  "versionName": "1.6.34",
-  "versionCode": 54,
-  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.34.apk",
-  "apkSize": 1677835,
+  "versionName": "1.6.35",
+  "versionCode": 55,
+  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.35.apk",
+  "apkSize": 1680435,
   "publishedAt": "2026-12-12",
-  "notes": "新增「清凝」壁纸：紫藤花下的少女与兔子插画，选中后主题色自动匹配为藤紫；设置界面去掉卡片高光，改为平整干净的磨砂面板。"
+  "notes": "切换页面时卡片不再瞬间变透明；设置→外观新增「主页模糊」滑杆，实时调节主页磨砂强度；主页卡片改为平整磨砂，修复底部与右侧边缘质感不一致；弱化弹窗与弹层高光；修复启动瞬间闪现默认界面。"
 }
