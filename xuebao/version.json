@@ -1,8 +1,8 @@
 {
-  "versionName": "1.6.33",
-  "versionCode": 53,
-  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.33.apk",
-  "apkSize": 1494131,
-  "publishedAt": "2026-12-02",
-  "notes": "底栏镜片手感优化：松手后镜片不再延迟回落，滑行到位就立即自然放下；划片内的图标和文字不再随按压、拖拽拉伸放大，保持接近原始大小，只保留轻微的透镜弧度。"
+  "versionName": "1.6.34",
+  "versionCode": 54,
+  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.34.apk",
+  "apkSize": 1677835,
+  "publishedAt": "2026-12-12",
+  "notes": "新增「清凝」壁纸：紫藤花下的少女与兔子插画，选中后主题色自动匹配为藤紫；设置界面去掉卡片高光，改为平整干净的磨砂面板。"
 }
