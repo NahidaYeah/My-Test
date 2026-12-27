@@ -1,8 +1,8 @@
 {
-  "versionName": "1.6.35",
-  "versionCode": 55,
-  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.35.apk",
-  "apkSize": 1680435,
-  "publishedAt": "2026-12-12",
-  "notes": "切换页面时卡片不再瞬间变透明；设置→外观新增「主页模糊」滑杆，实时调节主页磨砂强度；主页卡片改为平整磨砂，修复底部与右侧边缘质感不一致；弱化弹窗与弹层高光；修复启动瞬间闪现默认界面。"
+  "versionName": "1.6.36",
+  "versionCode": 56,
+  "apkUrl": "https://nahidayeah.github.io/My-Test/xuebao/xuebao-v1.6.36.apk",
+  "apkSize": 1681271,
+  "publishedAt": "2026-12-27",
+  "notes": "修复记一笔面板分类角上的省略号在部分手机（如 vivo）上溢出圆圈的问题；餐饮分类新增咖啡、奶茶、饮料三个子分类；优化后台自动记账灵敏度，缩短监听重连与补扫间隔。"
 }
