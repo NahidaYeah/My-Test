@@ -1,0 +1,8 @@
+{
+  "versionName": "1.0.2",
+  "versionCode": 3,
+  "apkUrl": "https://nahidayeah.github.io/My-Test/bike-timer/bike-timer-v1.0.2.apk",
+  "apkSize": 33828167,
+  "publishedAt": "2026-12-28",
+  "notes": "修复骑行页提示语被误判为还车导致开锁后 1~2 秒自动结束计时的问题；改为通过美团「订单详情」页识别真实还车并校验开始时间；新增开锁后 10 秒内忽略还车事件的保护。"
+}
