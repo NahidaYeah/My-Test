@@ -205,13 +205,13 @@
     </header>
 
     <p class="meta">
-      <span>v1.0.2</span>
+      <span>v1.0.3</span>
       <span>32.3 MB</span>
-      <span>2026-12-28</span>
+      <span>2026-12-31</span>
       <span>Android 10+</span>
     </p>
 
-    <a class="download" href="bike-timer-v1.0.2.apk" download="骑行计时-v1.0.2.apk">
+    <a class="download" href="bike-timer-v1.0.3.apk" download="骑行计时-v1.0.3.apk">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
       </svg>
@@ -222,11 +222,11 @@
     <section class="notes">
       <h2>更新内容</h2>
       <ol>
-        <li>修复骑行页提示语「骑行结束，请归还至安全区域～」被误判为还车，导致开锁后 1~2 秒就自动结束计时的问题。</li>
-        <li>还车识别改为匹配美团「订单详情」页中的本单骑行并校验开始时间，旧订单不会误触发。</li>
-        <li>新增保护：开锁后 10 秒内忽略还车事件；同一段文本同时出现开锁与结束文案时优先按开锁处理。</li>
-        <li>权限页新增「后台运行（防熄屏冻结）」引导：ColorOS / realme UI 需在耗电管理中选择「完全允许后台行为」，否则熄屏后提醒会延迟。</li>
-        <li>提醒闹钟改用系统级闹钟通道（setAlarmClock）；「实况通知 / 流体云上岛」改为可选并加说明；修复“下个提醒”显示与更新后无障碍状态误报。</li>
+        <li>调试页顶部实时显示「无障碍服务：运行中 / 未连接」与「通知监听：已连接 / 未连接」，未连接时给出恢复步骤。</li>
+        <li>无障碍 / 通知监听的连接、断开、中断以及事件处理异常都会写入调试记录，方便排查“不读取屏幕”的问题。</li>
+        <li>首页权限卡片以无障碍服务实际连接状态为准：被系统停用或断开时不再显示“已开启 / 全部就绪”，而是提示重新开启。</li>
+        <li>事件处理增加异常保护，单条事件出错不会再导致服务崩溃断开。</li>
+        <li>包含此前 1.0.2 修复：骑行页提示语不再误判为还车、改用美团订单详情识别真实还车、开锁后 10 秒保护、权限页新增 ColorOS「完全允许后台行为」引导。</li>
       </ol>
     </section>
 
